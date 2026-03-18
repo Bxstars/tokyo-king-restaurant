@@ -1,59 +1,107 @@
-# TokyoKingRestaurant
+# 🍣 Tokyo King — Gerenciador de Pedidos
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.2.3.
+![Angular](https://img.shields.io/badge/Angular-21-DD0031?style=for-the-badge&logo=angular&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-5.0-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![RxJS](https://img.shields.io/badge/RxJS-7.8-B7178C?style=for-the-badge&logo=reactivex&logoColor=white)
+![License](https://img.shields.io/badge/license-MIT-green?style=for-the-badge)
+![Status](https://img.shields.io/badge/status-Em%20Desenvolvimento-yellow?style=for-the-badge)
 
-## Development server
+> Aplicação web desenvolvida em **Angular 21** para o gerenciamento de pedidos de um restaurante fictício chamado **Tokyo King**.  
+> A interface permite acompanhar pedidos, visualizar métricas e monitorar o fluxo de pedidos em tempo real.
 
-To start a local development server, run:
+---
 
-```bash
-ng serve
-```
+## Funcionalidades
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+- **Listagem de Pedidos:**  
+  Exibe uma lista dinâmica com informações detalhadas:
+  - Nome do cliente  
+  - Itens pedidos  
+  - Valor total  
+  - Status do pedido *(pendente, em preparação, pronto, entregue)*  
 
-## Code scaffolding
+- **Cards Totalizadores:**  
+  Mostra indicadores principais em destaque:
+  - Total de pedidos realizados  
+  - Pedidos pendentes  
+  - Pedidos entregues  
+  - Receita total gerada  
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+- **Atualização Dinâmica:**  
+  Os dados são atualizados em tempo real, refletindo mudanças no status dos pedidos.  
 
-```bash
-ng generate component component-name
-```
+- **Design Responsivo:**  
+  Adaptado para **desktop**, **tablet** e **mobile**, garantindo boa experiência em qualquer dispositivo.
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+---
 
-```bash
-ng generate --help
-```
+## Demonstração
 
-## Building
+> ![Tokyo King Screenshot]()
 
-To build the project run:
+---
 
-```bash
-ng build
-```
+## Tecnologias Utilizadas
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+| Tecnologia | Descrição |
+|-------------|------------|
+| **Angular** | Framework principal do frontend |
+| **TypeScript** | Linguagem tipada para maior segurança e escalabilidade |
+| **Angular Router** | Gerenciamento de rotas e navegação |
+| **RxJS** | Programação reativa e controle de streams de dados |
+| **Tailwind** | Estilização responsiva da interface |
+| **ESLint / Prettier** | Padronização e qualidade de código |
 
-## Running unit tests
+---
 
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
+## Instalação e Execução
 
-```bash
-ng test
-```
+### Pré-requisitos
 
-## Running end-to-end tests
+  - Antes de começar, certifique-se de ter instalado:
+  
+  - Node.js (versão 18 ou superior)
+  
+  - Angular CLI (npm install -g @angular/cli)
 
-For end-to-end (e2e) testing, run:
+  ### Executando o projeto localmente
 
-```bash
-ng e2e
-```
+  ```bash
 
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
+  # Clone o repositório
+  git clone https://github.com/Bxstars/tokyo-king-restaurant.git
+  
+  # Acesse o diretório do projeto
+  cd tokyo-king-restaurant
+  
+  # Instale as dependências
+  npm install
+  
+  # Inicie o servidor de desenvolvimento
+  ng serve
+  
+  # Acesse em: http://localhost:4200/
 
-## Additional Resources
+  ```
+---
 
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+## Próximos Passos
+
+- Implementar autenticação de usuários (login e logout)
+- Criar relatórios exportáveis (CSV/PDF)
+- Integrar com API real de pedidos
+- Criar PWA para acesso offline
+
+---
+
+## Autor
+
+
+**Bárbara Xavier**
+
+- **[Github](https://github.com/Bxstars)**
+
+- **[Linkedin](https://www.linkedin.com/in/barbaraxavier-dev/)**
+
+<img src="src/assets/images/pengu-readme.png" style="width: 150px; height: 150px; border-radius: 10px;" />
+
